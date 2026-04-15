@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 30" width="160" height="30">
+  <circle cx="12" cy="15" r="11" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="2" y1="9" x2="22" y2="21" stroke="#1a1a1a" stroke-width="2"/>
+  <text x="28" y="21" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">PlanetScale</text>
+</svg>
